@@ -1,0 +1,409 @@
+{
+  "data": {
+    "cities": [
+      "Cairo",
+      "Alexandria",
+      "Minya",
+      "Aswan"
+    ],
+    "period": "1940-2024",
+    "years_used": {
+      "Alexandria": 85,
+      "Aswan": 85,
+      "Cairo": 85,
+      "Minya": 85
+    },
+    "reference_period": "1961-1990",
+    "recent_period": "1991-2020"
+  },
+  "trends": {
+    "Alexandria | Annual mean temperature": {
+      "slope_per_decade": 0.0993,
+      "ci_low": 0.0623,
+      "ci_high": 0.1364,
+      "p_value": 0.0,
+      "kendall_p": 2e-05,
+      "n_years": 85
+    },
+    "Alexandria | Annual mean daily maximum": {
+      "slope_per_decade": -0.0598,
+      "ci_low": -0.1399,
+      "ci_high": 0.0202,
+      "p_value": 0.14077,
+      "kendall_p": 0.75563,
+      "n_years": 85
+    },
+    "Alexandria | Annual mean daily minimum": {
+      "slope_per_decade": 0.1861,
+      "ci_low": 0.1396,
+      "ci_high": 0.2327,
+      "p_value": 0.0,
+      "kendall_p": 0.0,
+      "n_years": 85
+    },
+    "Alexandria | Diurnal temperature range": {
+      "slope_per_decade": -0.246,
+      "ci_low": -0.3504,
+      "ci_high": -0.1416,
+      "p_value": 1e-05,
+      "kendall_p": 0.01224,
+      "n_years": 85
+    },
+    "Alexandria | Hot days (Tmax >= 40 C)": {
+      "slope_per_decade": -0.0256,
+      "ci_low": -0.0881,
+      "ci_high": 0.0369,
+      "p_value": 0.41775,
+      "kendall_p": 0.84097,
+      "n_years": 85
+    },
+    "Alexandria | Tropical nights (Tmin >= 25 C)": {
+      "slope_per_decade": 1.417,
+      "ci_low": 0.9692,
+      "ci_high": 1.8649,
+      "p_value": 0.0,
+      "kendall_p": 0.0,
+      "n_years": 85
+    },
+    "Alexandria | Annual precipitation": {
+      "slope_per_decade": 3.1349,
+      "ci_low": -0.7647,
+      "ci_high": 7.0344,
+      "p_value": 0.11363,
+      "kendall_p": 0.81985,
+      "n_years": 85
+    },
+    "Alexandria | Rain days (>= 1 mm)": {
+      "slope_per_decade": 0.0535,
+      "ci_low": -0.7017,
+      "ci_high": 0.8088,
+      "p_value": 0.8882,
+      "kendall_p": 0.41593,
+      "n_years": 85
+    },
+    "Aswan | Annual mean temperature": {
+      "slope_per_decade": 0.1503,
+      "ci_low": 0.1029,
+      "ci_high": 0.1978,
+      "p_value": 0.0,
+      "kendall_p": 0.0,
+      "n_years": 85
+    },
+    "Aswan | Annual mean daily maximum": {
+      "slope_per_decade": 0.1575,
+      "ci_low": 0.1085,
+      "ci_high": 0.2065,
+      "p_value": 0.0,
+      "kendall_p": 0.0,
+      "n_years": 85
+    },
+    "Aswan | Annual mean daily minimum": {
+      "slope_per_decade": 0.1707,
+      "ci_low": 0.1182,
+      "ci_high": 0.2231,
+      "p_value": 0.0,
+      "kendall_p": 0.0,
+      "n_years": 85
+    },
+    "Aswan | Diurnal temperature range": {
+      "slope_per_decade": -0.0132,
+      "ci_low": -0.0447,
+      "ci_high": 0.0183,
+      "p_value": 0.40724,
+      "kendall_p": 0.17421,
+      "n_years": 85
+    },
+    "Aswan | Hot days (Tmax >= 40 C)": {
+      "slope_per_decade": 4.9463,
+      "ci_low": 3.4706,
+      "ci_high": 6.4219,
+      "p_value": 0.0,
+      "kendall_p": 0.0,
+      "n_years": 85
+    },
+    "Aswan | Tropical nights (Tmin >= 25 C)": {
+      "slope_per_decade": 4.4551,
+      "ci_low": 2.7168,
+      "ci_high": 6.1935,
+      "p_value": 0.0,
+      "kendall_p": 4e-05,
+      "n_years": 85
+    },
+    "Aswan | Annual precipitation": {
+      "slope_per_decade": -3.0702,
+      "ci_low": -7.6734,
+      "ci_high": 1.5329,
+      "p_value": 0.18828,
+      "kendall_p": 0.27243,
+      "n_years": 85
+    },
+    "Aswan | Rain days (>= 1 mm)": {
+      "slope_per_decade": -0.3019,
+      "ci_low": -0.7289,
+      "ci_high": 0.125,
+      "p_value": 0.16332,
+      "kendall_p": 0.21541,
+      "n_years": 85
+    },
+    "Cairo | Annual mean temperature": {
+      "slope_per_decade": 0.1157,
+      "ci_low": 0.058,
+      "ci_high": 0.1735,
+      "p_value": 0.00014,
+      "kendall_p": 0.00863,
+      "n_years": 85
+    },
+    "Cairo | Annual mean daily maximum": {
+      "slope_per_decade": 0.0745,
+      "ci_low": 0.0094,
+      "ci_high": 0.1396,
+      "p_value": 0.02545,
+      "kendall_p": 0.11262,
+      "n_years": 85
+    },
+    "Cairo | Annual mean daily minimum": {
+      "slope_per_decade": 0.197,
+      "ci_low": 0.1441,
+      "ci_high": 0.25,
+      "p_value": 0.0,
+      "kendall_p": 0.0,
+      "n_years": 85
+    },
+    "Cairo | Diurnal temperature range": {
+      "slope_per_decade": -0.1226,
+      "ci_low": -0.1555,
+      "ci_high": -0.0896,
+      "p_value": 0.0,
+      "kendall_p": 0.0,
+      "n_years": 85
+    },
+    "Cairo | Hot days (Tmax >= 40 C)": {
+      "slope_per_decade": 0.403,
+      "ci_low": -0.4225,
+      "ci_high": 1.2284,
+      "p_value": 0.33439,
+      "kendall_p": 0.48819,
+      "n_years": 85
+    },
+    "Cairo | Tropical nights (Tmin >= 25 C)": {
+      "slope_per_decade": 0.7243,
+      "ci_low": 0.3761,
+      "ci_high": 1.0724,
+      "p_value": 8e-05,
+      "kendall_p": 0.00055,
+      "n_years": 85
+    },
+    "Cairo | Annual precipitation": {
+      "slope_per_decade": -0.3502,
+      "ci_low": -1.7214,
+      "ci_high": 1.021,
+      "p_value": 0.61283,
+      "kendall_p": 0.19165,
+      "n_years": 85
+    },
+    "Cairo | Rain days (>= 1 mm)": {
+      "slope_per_decade": -0.0184,
+      "ci_low": -0.3062,
+      "ci_high": 0.2695,
+      "p_value": 0.89931,
+      "kendall_p": 0.6684,
+      "n_years": 85
+    },
+    "Minya | Annual mean temperature": {
+      "slope_per_decade": 0.1153,
+      "ci_low": 0.0684,
+      "ci_high": 0.1621,
+      "p_value": 0.0,
+      "kendall_p": 0.00014,
+      "n_years": 85
+    },
+    "Minya | Annual mean daily maximum": {
+      "slope_per_decade": 0.0985,
+      "ci_low": 0.045,
+      "ci_high": 0.152,
+      "p_value": 0.00044,
+      "kendall_p": 0.00285,
+      "n_years": 85
+    },
+    "Minya | Annual mean daily minimum": {
+      "slope_per_decade": 0.222,
+      "ci_low": 0.178,
+      "ci_high": 0.266,
+      "p_value": 0.0,
+      "kendall_p": 0.0,
+      "n_years": 85
+    },
+    "Minya | Diurnal temperature range": {
+      "slope_per_decade": -0.1235,
+      "ci_low": -0.1496,
+      "ci_high": -0.0974,
+      "p_value": 0.0,
+      "kendall_p": 0.0,
+      "n_years": 85
+    },
+    "Minya | Hot days (Tmax >= 40 C)": {
+      "slope_per_decade": 1.0971,
+      "ci_low": 0.2583,
+      "ci_high": 1.936,
+      "p_value": 0.01099,
+      "kendall_p": 0.13464,
+      "n_years": 85
+    },
+    "Minya | Tropical nights (Tmin >= 25 C)": {
+      "slope_per_decade": 3.1583,
+      "ci_low": 2.011,
+      "ci_high": 4.3056,
+      "p_value": 0.0,
+      "kendall_p": 0.00058,
+      "n_years": 85
+    },
+    "Minya | Annual precipitation": {
+      "slope_per_decade": -0.4073,
+      "ci_low": -1.9953,
+      "ci_high": 1.1807,
+      "p_value": 0.61132,
+      "kendall_p": 0.83757,
+      "n_years": 85
+    },
+    "Minya | Rain days (>= 1 mm)": {
+      "slope_per_decade": -0.1026,
+      "ci_low": -0.379,
+      "ci_high": 0.1738,
+      "p_value": 0.46243,
+      "kendall_p": 0.69724,
+      "n_years": 85
+    }
+  },
+  "period_change": {
+    "Alexandria": {
+      "baseline_years": "1961-1990",
+      "baseline_tmean_c": 20.08,
+      "recent_years": "1991-2020",
+      "recent_tmean_c": 20.53,
+      "change_c": 0.45,
+      "baseline_hot_days": 0.03,
+      "recent_hot_days": 0.1,
+      "change_hot_days": 0.07,
+      "baseline_tropical_nights": 1.63,
+      "recent_tropical_nights": 6.5,
+      "change_tropical_nights": 4.87,
+      "baseline_precip_mm": 85.74,
+      "recent_precip_mm": 94.79
+    },
+    "Aswan": {
+      "baseline_years": "1961-1990",
+      "baseline_tmean_c": 26.02,
+      "recent_years": "1991-2020",
+      "recent_tmean_c": 26.82,
+      "change_c": 0.8,
+      "baseline_hot_days": 64.1,
+      "recent_hot_days": 92.1,
+      "change_hot_days": 28.0,
+      "baseline_tropical_nights": 66.67,
+      "recent_tropical_nights": 95.77,
+      "change_tropical_nights": 29.1,
+      "baseline_precip_mm": 29.96,
+      "recent_precip_mm": 2.08
+    },
+    "Cairo": {
+      "baseline_years": "1961-1990",
+      "baseline_tmean_c": 21.41,
+      "recent_years": "1991-2020",
+      "recent_tmean_c": 22.06,
+      "change_c": 0.65,
+      "baseline_hot_days": 5.7,
+      "recent_hot_days": 7.9,
+      "change_hot_days": 2.2,
+      "baseline_tropical_nights": 0.5,
+      "recent_tropical_nights": 1.87,
+      "change_tropical_nights": 1.37,
+      "baseline_precip_mm": 26.27,
+      "recent_precip_mm": 17.87
+    },
+    "Minya": {
+      "baseline_years": "1961-1990",
+      "baseline_tmean_c": 22.57,
+      "recent_years": "1991-2020",
+      "recent_tmean_c": 23.08,
+      "change_c": 0.51,
+      "baseline_hot_days": 13.57,
+      "recent_hot_days": 15.77,
+      "change_hot_days": 2.2,
+      "baseline_tropical_nights": 9.5,
+      "recent_tropical_nights": 17.67,
+      "change_tropical_nights": 8.17,
+      "baseline_precip_mm": 13.14,
+      "recent_precip_mm": 5.21
+    }
+  },
+  "validation": {
+    "Aswan": {
+      "station_id": "EG000062414",
+      "months_matched": 607,
+      "bias_c": -0.308,
+      "mae_c": 0.453,
+      "rmse_c": 0.574,
+      "correlation": 0.998
+    },
+    "Alexandria": {
+      "station_id": "EGM00062318",
+      "months_matched": 672,
+      "bias_c": -0.41,
+      "mae_c": 0.584,
+      "rmse_c": 0.741,
+      "correlation": 0.993
+    },
+    "Minya": {
+      "station_id": "EGM00062387",
+      "months_matched": 527,
+      "bias_c": 0.889,
+      "mae_c": 0.918,
+      "rmse_c": 1.118,
+      "correlation": 0.995
+    }
+  },
+  "warmest_years": {
+    "Alexandria": {
+      "year": 2024,
+      "tmean_c": 21.8
+    },
+    "Aswan": {
+      "year": 2010,
+      "tmean_c": 28.66
+    },
+    "Cairo": {
+      "year": 2024,
+      "tmean_c": 24.2
+    },
+    "Minya": {
+      "year": 2024,
+      "tmean_c": 24.77
+    }
+  },
+  "seasonality_shift": {
+    "Alexandria": {
+      "largest_month_shift": 10,
+      "largest_shift_c": 0.88,
+      "smallest_month_shift": 4,
+      "smallest_shift_c": -0.06
+    },
+    "Aswan": {
+      "largest_month_shift": 10,
+      "largest_shift_c": 1.36,
+      "smallest_month_shift": 4,
+      "smallest_shift_c": 0.31
+    },
+    "Cairo": {
+      "largest_month_shift": 9,
+      "largest_shift_c": 1.24,
+      "smallest_month_shift": 4,
+      "smallest_shift_c": -0.15
+    },
+    "Minya": {
+      "largest_month_shift": 9,
+      "largest_shift_c": 1.14,
+      "smallest_month_shift": 4,
+      "smallest_shift_c": -0.39
+    }
+  }
+}

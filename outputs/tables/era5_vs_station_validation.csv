@@ -1,0 +1,4 @@
+city,station_id,months_matched,bias_c,mae_c,rmse_c,correlation
+Aswan,EG000062414,607,-0.308,0.453,0.574,0.998
+Alexandria,EGM00062318,672,-0.41,0.584,0.741,0.993
+Minya,EGM00062387,527,0.889,0.918,1.118,0.995

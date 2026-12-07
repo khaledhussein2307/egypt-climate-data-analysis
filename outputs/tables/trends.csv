@@ -1,0 +1,33 @@
+city,indicator,unit,n_years,slope_per_decade,ci_low,ci_high,p_value,kendall_tau,kendall_p,r_squared
+Alexandria,Annual mean temperature,degC per decade,85,0.0993,0.0623,0.1364,0.0,0.312,0.0,0.2554
+Alexandria,Annual mean daily maximum,degC per decade,85,-0.0598,-0.1399,0.0202,0.1408,0.023,0.7556,0.026
+Alexandria,Annual mean daily minimum,degC per decade,85,0.1861,0.1396,0.2327,0.0,0.4336,0.0,0.4325
+Alexandria,Diurnal temperature range,degC per decade,85,-0.246,-0.3504,-0.1416,0.0,-0.1849,0.0122,0.2092
+Alexandria,Hot days (Tmax >= 40 C),days per decade,85,-0.0256,-0.0881,0.0369,0.4178,-0.0176,0.841,0.0079
+Alexandria,Tropical nights (Tmin >= 25 C),nights per decade,85,1.417,0.9692,1.8649,0.0,0.3971,0.0,0.3231
+Alexandria,Annual precipitation,mm per decade,85,3.1349,-0.7647,7.0344,0.1136,-0.0168,0.8199,0.0299
+Alexandria,Rain days (>= 1 mm),days per decade,85,0.0535,-0.7017,0.8088,0.8882,-0.061,0.4159,0.0002
+Aswan,Annual mean temperature,degC per decade,85,0.1503,0.1029,0.1978,0.0,0.4197,0.0,0.3235
+Aswan,Annual mean daily maximum,degC per decade,85,0.1575,0.1085,0.2065,0.0,0.4291,0.0,0.3298
+Aswan,Annual mean daily minimum,degC per decade,85,0.1707,0.1182,0.2231,0.0,0.4056,0.0,0.3351
+Aswan,Diurnal temperature range,degC per decade,85,-0.0132,-0.0447,0.0183,0.4072,-0.1003,0.1742,0.0083
+Aswan,Hot days (Tmax >= 40 C),days per decade,85,4.9463,3.4706,6.4219,0.0,0.3896,0.0,0.3487
+Aswan,Tropical nights (Tmin >= 25 C),nights per decade,85,4.4551,2.7168,6.1935,0.0,0.3047,0.0,0.2384
+Aswan,Annual precipitation,mm per decade,85,-3.0702,-7.6734,1.5329,0.1883,-0.0825,0.2724,0.0208
+Aswan,Rain days (>= 1 mm),days per decade,85,-0.3019,-0.7289,0.125,0.1633,-0.1035,0.2154,0.0233
+Cairo,Annual mean temperature,degC per decade,85,0.1157,0.058,0.1735,0.0001,0.1938,0.0086,0.1606
+Cairo,Annual mean daily maximum,degC per decade,85,0.0745,0.0094,0.1396,0.0255,0.1171,0.1126,0.0587
+Cairo,Annual mean daily minimum,degC per decade,85,0.197,0.1441,0.25,0.0,0.4138,0.0,0.3976
+Cairo,Diurnal temperature range,degC per decade,85,-0.1226,-0.1555,-0.0896,0.0,-0.4112,0.0,0.3974
+Cairo,Hot days (Tmax >= 40 C),days per decade,85,0.403,-0.4225,1.2284,0.3344,-0.0525,0.4882,0.0112
+Cairo,Tropical nights (Tmin >= 25 C),nights per decade,85,0.7243,0.3761,1.0724,0.0001,0.2869,0.0005,0.171
+Cairo,Annual precipitation,mm per decade,85,-0.3502,-1.7214,1.021,0.6128,-0.0964,0.1917,0.0031
+Cairo,Rain days (>= 1 mm),days per decade,85,-0.0184,-0.3062,0.2695,0.8993,-0.033,0.6684,0.0002
+Minya,Annual mean temperature,degC per decade,85,0.1153,0.0684,0.1621,0.0,0.2812,0.0001,0.2241
+Minya,Annual mean daily maximum,degC per decade,85,0.0985,0.045,0.152,0.0004,0.2202,0.0029,0.1391
+Minya,Annual mean daily minimum,degC per decade,85,0.222,0.178,0.266,0.0,0.5518,0.0,0.548
+Minya,Diurnal temperature range,degC per decade,85,-0.1235,-0.1496,-0.0974,0.0,-0.5204,0.0,0.5161
+Minya,Hot days (Tmax >= 40 C),days per decade,85,1.0971,0.2583,1.936,0.011,0.113,0.1346,0.0754
+Minya,Tropical nights (Tmin >= 25 C),nights per decade,85,3.1583,2.011,4.3056,0.0,0.2591,0.0006,0.2653
+Minya,Annual precipitation,mm per decade,85,-0.4073,-1.9953,1.1807,0.6113,0.0152,0.8376,0.0031
+Minya,Rain days (>= 1 mm),days per decade,85,-0.1026,-0.379,0.1738,0.4624,0.0319,0.6972,0.0065
